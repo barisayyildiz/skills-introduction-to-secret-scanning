@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - credentials.yml
+  workflow_dispatch: 
+
 
 permissions:
   contents: write
